@@ -1,5 +1,7 @@
 # Wayback Archiver
 
+**🌟 [Live Demo](https://gleeful-fudge-162541.netlify.app/)**
+
 A modern, fast, and sleek web application to bulk-archive URLs to the Internet Archive's Wayback Machine. Built with React, Vite, and an Express proxy to seamlessly bypass browser CORS limitations, with native support for functioning as a standalone Chrome Extension.
 
 ## Features
