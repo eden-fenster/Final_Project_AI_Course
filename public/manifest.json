@@ -1,0 +1,13 @@
+{
+  "manifest_version": 3,
+  "name": "Wayback Archiver",
+  "version": "1.0.0",
+  "description": "Archive web pages instantly to the Wayback Machine.",
+  "action": {
+    "default_popup": "index.html",
+    "default_title": "Wayback Archiver"
+  },
+  "host_permissions": [
+    "*://web.archive.org/*"
+  ]
+}
